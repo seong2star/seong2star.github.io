@@ -33,13 +33,14 @@
     }
     .badge {
       display: inline-block;
-      padding: 4px 10px;
+      padding: 6px 14px;
       border-radius: 999px;
       background: var(--accent-soft);
       color: var(--accent);
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 8px;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      margin-bottom: 10px;
     }
     h1 {
       margin: 0 0 6px;
@@ -78,15 +79,22 @@
     .btn {
       display: inline-block;
       margin-top: 6px;
-      padding: 11px 18px;
+      margin-bottom: 10px;
+      padding: 12px 22px;
       border-radius: 999px;
       background: var(--accent);
       color: #FFFFFF;
-      font-size: 14px;
+      font-size: 15px;
       font-weight: 700;
       text-decoration: none;
     }
     .btn:hover { opacity: 0.92; }
+    .email-line {
+      font-size: 14px;
+      color: var(--sub);
+      margin-bottom: 10px;
+      word-break: break-all;
+    }
     a.inline {
       color: var(--accent);
       text-decoration: none;
@@ -119,7 +127,8 @@
     <section class="card">
       <h2>이메일 문의</h2>
       <p>앱 사용 중 불편한 점, 오류 제보, 기능 제안이 있다면 아래 이메일로 언제든 문의해 주세요.</p>
-      <a class="btn" href="mailto:YOUR_EMAIL@example.com?subject=[CleanStar]%20문의">YOUR_EMAIL@example.com 으로 문의하기</a>
+      <a class="btn" href="mailto:superseong21004@gmail.com?subject=[CleanStar]%20문의">이메일로 문의하기</a>
+      <p class="email-line">문의 주소: <a class="inline" href="mailto:superseong21004@gmail.com">superseong21004@gmail.com</a></p>
       <ul>
         <li>빠른 확인을 위해 <strong>기기 모델, iOS 버전, CleanStar 앱 버전</strong>을 함께 적어주시면 도움이 됩니다.</li>
       </ul>
@@ -141,12 +150,12 @@
       <p>아니요. CleanStar의 모든 분석·압축·정리 작업은 <strong>100% 기기 내부에서만 처리</strong>되며 외부 서버로 전송되지 않습니다. (단, 무료 서비스 유지를 위한 광고 제공에는 네트워크가 사용됩니다.)</p>
 
       <h3>Q5. 선택한 일부 사진·영상만 접근을 허용할 수 있나요?</h3>
-      <p>네. iOS 사진 권한에서 <strong>제한된 접근</strong>을 선택하시면 허용한 항목만 표시되며, 앱 내 <strong>[설정 &gt; 사진 보관함 권한]</strong>에서 언제든 항목을 추가하거나 시스템 권한을 변경할 수 있습니다.</p>
+      <p>네. iOS 사진 권한에서 <strong>제한된 접근</strong>을 선택하시면 허용한 항목만 표시되며, 앱 내 <strong>[설정 &gt; 권한 및 처리 안내]</strong>에서 언제든 항목을 추가하거나 시스템 권한을 변경할 수 있습니다.</p>
     </section>
 
     <section class="card">
       <h2>Support (English)</h2>
-      <p>If you experience any issues or have feedback for <strong>CleanStar</strong>, please reach out via email at <a class="inline" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a> with your device model, iOS version, and app version.</p>
+      <p>If you experience any issues or have feedback for <strong>CleanStar</strong>, please reach out via email at <a class="inline" href="mailto:superseong21004@gmail.com">superseong21004@gmail.com</a> with your device model, iOS version, and app version.</p>
       <p>Note: Deleted items are moved to the iOS Photos app's <em>Recently Deleted</em> album per iOS policy. Empty that album to reclaim storage immediately.</p>
       <p>Related: <a class="inline" href="./privacy.html">Privacy Policy</a></p>
     </section>
