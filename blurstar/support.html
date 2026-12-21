@@ -72,9 +72,21 @@
       text-decoration: none;
       font-size: 13px;
       font-weight: 600;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
     .nav a:hover {
       border-color: var(--accent);
+    }
+    .nav a.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: #ffffff;
+    }
+    .lang-panel {
+      display: none;
+    }
+    .lang-panel.active {
+      display: block;
     }
     section {
       margin-bottom: 18px;
@@ -123,11 +135,6 @@
       font-size: 14px;
       text-decoration: none;
     }
-    .divider {
-      margin: 36px 0 24px;
-      border: 0;
-      border-top: 1px solid var(--border);
-    }
     footer {
       margin-top: 28px;
       text-align: center;
@@ -140,18 +147,18 @@
   <main class="container">
     <header>
       <span class="badge">BlurStar Support</span>
-      <h1 id="page-title">앱 지원 및 고객센터 (App Support)</h1>
+      <h1 id="page-title">앱 지원 및 고객센터</h1>
       <p class="meta" id="page-meta">사진·영상 자동 얼굴 모자이크 &amp; 편집 툴킷 · 개발자: Eunseong Cho</p>
       <nav class="nav" aria-label="Page navigation" id="page-nav">
-        <a href="#ko" id="nav-ko">한국어 안내</a>
+        <a href="#ko" id="nav-ko" class="active" aria-current="true">한국어 안내</a>
         <a href="#en" id="nav-en">English Support</a>
-        <a href="./privacy.html" id="nav-privacy">개인정보 처리방침 (Privacy Policy)</a>
+        <a href="./privacy.html#ko" id="nav-privacy">개인정보 처리방침</a>
       </nav>
     </header>
 
     <div id="content-wrapper">
       <!-- KOREAN VERSION -->
-      <div id="ko" lang="ko">
+      <div id="lang-ko" class="lang-panel active" lang="ko">
         <section>
           <h2>주요 기능</h2>
           <ul>
@@ -192,10 +199,8 @@
         </section>
       </div>
 
-      <hr class="divider" id="lang-divider" />
-
       <!-- ENGLISH VERSION -->
-      <div id="en" lang="en">
+      <div id="lang-en" class="lang-panel" lang="en">
         <section>
           <h2>Key Features</h2>
           <ul>
@@ -235,48 +240,79 @@
     </div>
 
     <footer>
-      &copy; 2026 Eunseong Cho · BlurStar · <a href="./privacy.html">Privacy Policy</a>
+      &copy; 2026 Eunseong Cho · BlurStar · <a href="./privacy.html#ko" id="footer-privacy">개인정보 처리방침</a>
     </footer>
   </main>
 
   <script>
     (function () {
-      var params = new URLSearchParams(window.location.search);
-      var langParam = (params.get("lang") || "").toLowerCase();
-      var hash = window.location.hash.toLowerCase();
-      var browserLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+      var pageTitle = document.getElementById("page-title");
+      var pageMeta = document.getElementById("page-meta");
+      var navKo = document.getElementById("nav-ko");
+      var navEn = document.getElementById("nav-en");
+      var navPrivacy = document.getElementById("nav-privacy");
+      var footerPrivacy = document.getElementById("footer-privacy");
+      var koBlock = document.getElementById("lang-ko");
+      var enBlock = document.getElementById("lang-en");
 
-      var preferEnglish = false;
-      if (langParam === "en" || hash === "#en") {
-        preferEnglish = true;
-      } else if (langParam === "ko" || hash === "#ko") {
-        preferEnglish = false;
-      } else {
-        preferEnglish = !browserLang.startsWith("ko");
+      function detectInitialLang() {
+        var params = new URLSearchParams(window.location.search);
+        var langParam = (params.get("lang") || "").toLowerCase();
+        var hash = window.location.hash.toLowerCase();
+        var browserLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+
+        if (langParam === "en" || hash === "#en") return "en";
+        if (langParam === "ko" || hash === "#ko") return "ko";
+        return browserLang.startsWith("ko") ? "ko" : "en";
       }
 
-      if (preferEnglish) {
-        document.documentElement.lang = "en";
-        document.title = "BlurStar Support | 지원";
-        document.getElementById("page-title").textContent = "App Support (앱 지원)";
-        document.getElementById("page-meta").textContent = "On-Device Face Mosaic & Video Editing Toolkit · Developer: Eunseong Cho";
+      function applyLang(lang, updateHash) {
+        var isEn = lang === "en";
 
-        var nav = document.getElementById("page-nav");
-        var navKo = document.getElementById("nav-ko");
-        var navEn = document.getElementById("nav-en");
-        var navPrivacy = document.getElementById("nav-privacy");
-        navEn.textContent = "English Support";
-        navKo.textContent = "한국어 안내";
-        navPrivacy.textContent = "Privacy Policy (개인정보 처리방침)";
-        nav.insertBefore(navEn, navKo);
+        document.documentElement.lang = isEn ? "en" : "ko";
+        document.title = isEn ? "BlurStar Support" : "BlurStar 지원";
+        pageTitle.textContent = isEn ? "App Support" : "앱 지원 및 고객센터";
+        pageMeta.textContent = isEn
+          ? "On-Device Face Mosaic & Video Editing Toolkit · Developer: Eunseong Cho"
+          : "사진·영상 자동 얼굴 모자이크 & 편집 툴킷 · 개발자: Eunseong Cho";
 
-        var wrapper = document.getElementById("content-wrapper");
-        var koBlock = document.getElementById("ko");
-        var enBlock = document.getElementById("en");
-        var divider = document.getElementById("lang-divider");
-        wrapper.insertBefore(enBlock, koBlock);
-        wrapper.insertBefore(divider, koBlock);
+        var privacyHref = isEn ? "./privacy.html#en" : "./privacy.html#ko";
+        var privacyLabel = isEn ? "Privacy Policy" : "개인정보 처리방침";
+        navPrivacy.textContent = privacyLabel;
+        navPrivacy.setAttribute("href", privacyHref);
+        footerPrivacy.textContent = privacyLabel;
+        footerPrivacy.setAttribute("href", privacyHref);
+
+        navKo.classList.toggle("active", !isEn);
+        navEn.classList.toggle("active", isEn);
+        navKo.setAttribute("aria-current", !isEn ? "true" : "false");
+        navEn.setAttribute("aria-current", isEn ? "true" : "false");
+
+        koBlock.classList.toggle("active", !isEn);
+        enBlock.classList.toggle("active", isEn);
+
+        if (updateHash && window.history && window.history.replaceState) {
+          window.history.replaceState(null, "", isEn ? "#en" : "#ko");
+        }
       }
+
+      navKo.addEventListener("click", function (e) {
+        e.preventDefault();
+        applyLang("ko", true);
+      });
+
+      navEn.addEventListener("click", function (e) {
+        e.preventDefault();
+        applyLang("en", true);
+      });
+
+      window.addEventListener("hashchange", function () {
+        var hash = window.location.hash.toLowerCase();
+        if (hash === "#en") applyLang("en", false);
+        else if (hash === "#ko") applyLang("ko", false);
+      });
+
+      applyLang(detectInitialLang(), false);
     })();
   </script>
 </body>
