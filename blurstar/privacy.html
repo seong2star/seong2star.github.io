@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BlurStar 개인정보 처리방침 | Privacy Policy</title>
+  <title>BlurStar Privacy Policy</title>
   <style>
     :root {
       --bg: #0b0b0f;
@@ -24,6 +24,9 @@
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
       line-height: 1.68;
       -webkit-font-smoothing: antialiased;
+    }
+    :lang(ja) {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
     }
     .container {
       max-width: 780px;
@@ -140,18 +143,93 @@
   <main class="container">
     <header>
       <span class="badge">BlurStar</span>
-      <h1 id="page-title">개인정보 처리방침</h1>
-      <p class="meta" id="page-meta">시행일: 2026-12-15 · 개발자: Eunseong Cho</p>
+      <h1 id="page-title">Privacy Policy</h1>
+      <p class="meta" id="page-meta">Effective Date: 2026-12-15 · Developer: Eunseong Cho</p>
       <nav class="nav" aria-label="Page navigation" id="page-nav">
-        <a href="#ko" id="nav-ko" class="active" aria-current="true">한국어 원문</a>
-        <a href="#en" id="nav-en">English Version</a>
-        <a href="./support.html#ko" id="nav-support">앱 지원 · 문의</a>
+        <a href="#en" id="nav-en" class="active" aria-current="true">English</a>
+        <a href="#ko" id="nav-ko">한국어</a>
+        <a href="#ja" id="nav-ja">日本語</a>
+        <a href="./support.html#en" id="nav-support">App Support</a>
       </nav>
     </header>
 
     <div id="content-wrapper">
+      <!-- ENGLISH VERSION (DEFAULT) -->
+      <div id="lang-en" class="lang-panel active" lang="en">
+        <section>
+          <h2>1. Core Principle: 100% On-Device Processing</h2>
+          <div class="highlight">
+            BlurStar does not require account registration or login, and does not upload, collect, or store your photos, videos, or edited media on any external server.
+          </div>
+          <p>
+            All media features—including face detection, photo and video mosaic, quality enhancement, and video editing—run strictly on your device.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Device Permissions</h2>
+          <ul>
+            <li><strong>Photo Library Access:</strong> Used solely to load photos or videos you choose to edit and to save exported results back to your library.</li>
+            <li>Both full library access and limited selected-photos access are supported and can be changed anytime in your device settings.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. Advertising &amp; Third-Party SDK (Google AdMob)</h2>
+          <p>
+            To keep BlurStar free to use, the app displays ads provided by <strong>Google AdMob</strong>. Network requests for advertising are completely isolated from your local photo and video files.
+          </p>
+          <p>
+            For ad delivery, frequency capping, measurement, and stability diagnostics, Google AdMob may process the following categories of data:
+          </p>
+          <ul>
+            <li>Device or advertising identifiers (IDFA only if you grant permission via App Tracking Transparency)</li>
+            <li>Coarse location derived from IP address</li>
+            <li>Product interaction and advertising data (such as ad impressions and taps)</li>
+            <li>Diagnostics and crash/performance data</li>
+          </ul>
+          <p>
+            For more details, please review Google's policies:<br />
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> ·
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Information for Ads</a>
+          </p>
+          <p>
+            You may decline tracking in the permission prompt or manage it anytime under <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. Declining tracking does not restrict any editing feature; non-personalized ads may still be shown.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Data Retention</h2>
+          <p>
+            Because the developer does not operate backend user accounts or media storage servers, no personal media files are retained by the developer. Any temporary working files generated on-device during editing are cleared automatically or removed when the app is uninstalled.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Children's Privacy</h2>
+          <p>
+            BlurStar does not knowingly collect personal information from children under the applicable legal age in their jurisdiction. If you believe any issue exists, please contact us immediately.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. Changes to This Policy</h2>
+          <p>
+            This Privacy Policy may be updated from time to time. Any updates will be posted on this page with an updated effective date.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Contact</h2>
+          <ul>
+            <li><strong>Developer:</strong> Eunseong Cho</li>
+            <li><strong>Email:</strong> <a href="mailto:superseong21004@gmail.com">superseong21004@gmail.com</a></li>
+          </ul>
+        </section>
+      </div>
+
       <!-- KOREAN VERSION -->
-      <div id="lang-ko" class="lang-panel active" lang="ko">
+      <div id="lang-ko" class="lang-panel" lang="ko">
         <section>
           <h2>1. 핵심 원칙: 100% 기기 내 로컬 처리</h2>
           <div class="highlight">
@@ -227,76 +305,79 @@
         </section>
       </div>
 
-      <!-- ENGLISH VERSION -->
-      <div id="lang-en" class="lang-panel" lang="en">
+      <!-- JAPANESE VERSION -->
+      <div id="lang-ja" class="lang-panel" lang="ja">
         <section>
-          <h2>1. Core Principle: 100% On-Device Processing</h2>
+          <h2>1. 基本原則：100% 端末内処理</h2>
           <div class="highlight">
-            BlurStar does not require account registration or login, and does not upload, collect, or store your photos, videos, or edited media on any external server.
+            BlurStarは会員登録やログインを必要とせず、選択された写真・動画の元データや編集結果を外部サーバーへ送信・収集・保存することは一切ありません。
           </div>
           <p>
-            All media features—including face detection, photo and video mosaic, quality enhancement, and video editing—run strictly on your device.
+            AIによる顔自動認識、写真・動画のモザイク・ぼかし合成、画質補正、動画編集などのメディア処理は、すべてお使いの端末内（オンデバイス）で直接完結します。
           </p>
         </section>
 
         <section>
-          <h2>2. Device Permissions</h2>
+          <h2>2. アクセス権限と利用目的</h2>
           <ul>
-            <li><strong>Photo Library Access:</strong> Used solely to load photos or videos you choose to edit and to save exported results back to your library.</li>
-            <li>Both full library access and limited selected-photos access are supported and can be changed anytime in your device settings.</li>
+            <li><strong>写真ライブラリへのアクセス権限（任意）：</strong>編集対象の写真・動画を読み込み、加工・補正が完了したデータを端末の写真ライブラリへ保存する目的でのみ使用します。</li>
+            <li>すべての写真への「フルアクセス」だけでなく、選択した項目のみを許可する「選択した写真のみ」にも対応しており、端末の設定からいつでも変更できます。</li>
           </ul>
         </section>
 
         <section>
-          <h2>3. Advertising &amp; Third-Party SDK (Google AdMob)</h2>
+          <h2>3. 広告配信と第三者サービス（Google AdMob）</h2>
           <p>
-            To keep BlurStar free to use, the app displays ads provided by <strong>Google AdMob</strong>. Network requests for advertising are completely isolated from your local photo and video files.
+            BlurStarはアプリを無料で提供するため、画面内の広告表示枠に限り <strong>Google AdMob</strong> 広告SDKを使用しています。広告配信のための通信は、お客様の写真・動画データと完全に分離されています。
           </p>
           <p>
-            For ad delivery, frequency capping, measurement, and stability diagnostics, Google AdMob may process the following categories of data:
+            Google AdMobは、広告の配信・表示頻度の制御・効果測定・不具合解析のため、以下の情報を処理する場合があります。
           </p>
           <ul>
-            <li>Device or advertising identifiers (IDFA only if you grant permission via App Tracking Transparency)</li>
-            <li>Coarse location derived from IP address</li>
-            <li>Product interaction and advertising data (such as ad impressions and taps)</li>
-            <li>Diagnostics and crash/performance data</li>
+            <li>端末識別子および広告識別子（IDFA：App Tracking Transparencyで許可された場合のみ）</li>
+            <li>IPアドレスに基づくおおよその位置情報</li>
+            <li>広告の表示回数やタップなどの操作・広告データ</li>
+            <li>クラッシュログやパフォーマンスなどの診断データ</li>
           </ul>
           <p>
-            For more details, please review Google's policies:<br />
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> ·
-            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google Uses Information for Ads</a>
+            詳細については、Googleの公式ポリシーをご確認ください。<br />
+            <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a> ·
+            <a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer">Google 広告に関するポリシー</a>
           </p>
           <p>
-            You may decline tracking in the permission prompt or manage it anytime under <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. Declining tracking does not restrict any editing feature; non-personalized ads may still be shown.
+            初回起動時の確認ダイアログでトラッキングを拒否できるほか、いつでも <strong>設定 &gt; プライバシーとセキュリティ &gt; トラッキング</strong> から変更できます。トラッキングを許可しない場合でもすべての編集機能をそのまま利用でき、非パーソナライズ広告が表示されることがあります。
           </p>
         </section>
 
         <section>
-          <h2>4. Data Retention</h2>
+          <h2>4. データの保管と破棄</h2>
           <p>
-            Because the developer does not operate backend user accounts or media storage servers, no personal media files are retained by the developer. Any temporary working files generated on-device during editing are cleared automatically or removed when the app is uninstalled.
+            開発者は会員データベースやメディア保存サーバーを運営していないため、お客様の個人情報や写真・動画データを保有しません。編集時に端末内で生成される一時キャッシュファイルは処理終了後に自動で整理されるほか、アプリを削除すると端末から完全に消去されます。
           </p>
         </section>
 
         <section>
-          <h2>5. Children's Privacy</h2>
+          <h2>5. お子様のプライバシー保護</h2>
           <p>
-            BlurStar does not knowingly collect personal information from children under the applicable legal age in their jurisdiction. If you believe any issue exists, please contact us immediately.
+            本アプリは、お住まいの地域の法定年齢未満のお子様から個人情報を故意に収集することはありません。ご不明点や懸念がある場合は、下記連絡先までお知らせください。
           </p>
         </section>
 
         <section>
-          <h2>6. Changes to This Policy</h2>
+          <h2>6. プライバシーポリシーの変更</h2>
           <p>
-            This Privacy Policy may be updated from time to time. Any updates will be posted on this page with an updated effective date.
+            法令やアプリ機能の変更に伴い、本ポリシーを改定する場合があります。変更時は施行日とあわせて本ページにてお知らせします。
           </p>
         </section>
 
         <section>
-          <h2>7. Contact</h2>
+          <h2>7. お問い合わせ</h2>
+          <p>
+            プライバシーに関するお問い合わせ・ご要望は、下記メールアドレスまでご連絡ください。
+          </p>
           <ul>
-            <li><strong>Developer:</strong> Eunseong Cho</li>
-            <li><strong>Email:</strong> <a href="mailto:superseong21004@gmail.com">superseong21004@gmail.com</a></li>
+            <li><strong>開発者：</strong>Eunseong Cho</li>
+            <li><strong>メール：</strong><a href="mailto:superseong21004@gmail.com">superseong21004@gmail.com</a></li>
           </ul>
         </section>
       </div>
@@ -311,11 +392,37 @@
     (function () {
       var pageTitle = document.getElementById("page-title");
       var pageMeta = document.getElementById("page-meta");
-      var navKo = document.getElementById("nav-ko");
       var navEn = document.getElementById("nav-en");
+      var navKo = document.getElementById("nav-ko");
+      var navJa = document.getElementById("nav-ja");
       var navSupport = document.getElementById("nav-support");
-      var koBlock = document.getElementById("lang-ko");
       var enBlock = document.getElementById("lang-en");
+      var koBlock = document.getElementById("lang-ko");
+      var jaBlock = document.getElementById("lang-ja");
+
+      var CONFIG = {
+        en: {
+          docTitle: "BlurStar Privacy Policy",
+          heading: "Privacy Policy",
+          meta: "Effective Date: 2026-12-15 · Developer: Eunseong Cho",
+          supportLabel: "App Support",
+          supportHref: "./support.html#en"
+        },
+        ko: {
+          docTitle: "BlurStar 개인정보 처리방침",
+          heading: "개인정보 처리방침",
+          meta: "시행일: 2026-12-15 · 개발자: Eunseong Cho",
+          supportLabel: "앱 지원 · 문의",
+          supportHref: "./support.html#ko"
+        },
+        ja: {
+          docTitle: "BlurStar プライバシーポリシー",
+          heading: "プライバシーポリシー",
+          meta: "施行日: 2026-12-15 · 開発者: Eunseong Cho",
+          supportLabel: "サポート・お問い合わせ",
+          supportHref: "./support.html#ja"
+        }
+      };
 
       function detectInitialLang() {
         var params = new URLSearchParams(window.location.search);
@@ -323,53 +430,51 @@
         var hash = window.location.hash.toLowerCase();
         var browserLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
 
-        if (langParam === "en" || hash === "#en") return "en";
+        if (langParam === "ja" || hash === "#ja") return "ja";
         if (langParam === "ko" || hash === "#ko") return "ko";
-        return browserLang.startsWith("ko") ? "ko" : "en";
+        if (langParam === "en" || hash === "#en") return "en";
+
+        if (browserLang.startsWith("ja")) return "ja";
+        if (browserLang.startsWith("ko")) return "ko";
+        return "en";
       }
 
       function applyLang(lang, updateHash) {
-        var isEn = lang === "en";
+        var activeLang = CONFIG[lang] ? lang : "en";
+        var cfg = CONFIG[activeLang];
 
-        document.documentElement.lang = isEn ? "en" : "ko";
-        document.title = isEn
-          ? "BlurStar Privacy Policy"
-          : "BlurStar 개인정보 처리방침";
-        pageTitle.textContent = isEn ? "Privacy Policy" : "개인정보 처리방침";
-        pageMeta.textContent = isEn
-          ? "Effective Date: 2026-12-15 · Developer: Eunseong Cho"
-          : "시행일: 2026-12-15 · 개발자: Eunseong Cho";
+        document.documentElement.lang = activeLang;
+        document.title = cfg.docTitle;
+        pageTitle.textContent = cfg.heading;
+        pageMeta.textContent = cfg.meta;
 
-        navSupport.textContent = isEn ? "App Support" : "앱 지원 · 문의";
-        navSupport.setAttribute("href", isEn ? "./support.html#en" : "./support.html#ko");
+        navSupport.textContent = cfg.supportLabel;
+        navSupport.setAttribute("href", cfg.supportHref);
 
-        navKo.classList.toggle("active", !isEn);
-        navEn.classList.toggle("active", isEn);
-        navKo.setAttribute("aria-current", !isEn ? "true" : "false");
-        navEn.setAttribute("aria-current", isEn ? "true" : "false");
+        var navMap = { en: navEn, ko: navKo, ja: navJa };
+        var blockMap = { en: enBlock, ko: koBlock, ja: jaBlock };
 
-        koBlock.classList.toggle("active", !isEn);
-        enBlock.classList.toggle("active", isEn);
+        ["en", "ko", "ja"].forEach(function (code) {
+          var isCurrent = code === activeLang;
+          navMap[code].classList.toggle("active", isCurrent);
+          navMap[code].setAttribute("aria-current", isCurrent ? "true" : "false");
+          blockMap[code].classList.toggle("active", isCurrent);
+        });
 
         if (updateHash && window.history && window.history.replaceState) {
-          window.history.replaceState(null, "", isEn ? "#en" : "#ko");
+          window.history.replaceState(null, "", "#" + activeLang);
         }
       }
 
-      navKo.addEventListener("click", function (e) {
-        e.preventDefault();
-        applyLang("ko", true);
-      });
-
-      navEn.addEventListener("click", function (e) {
-        e.preventDefault();
-        applyLang("en", true);
-      });
+      navEn.addEventListener("click", function (e) { e.preventDefault(); applyLang("en", true); });
+      navKo.addEventListener("click", function (e) { e.preventDefault(); applyLang("ko", true); });
+      navJa.addEventListener("click", function (e) { e.preventDefault(); applyLang("ja", true); });
 
       window.addEventListener("hashchange", function () {
         var hash = window.location.hash.toLowerCase();
         if (hash === "#en") applyLang("en", false);
         else if (hash === "#ko") applyLang("ko", false);
+        else if (hash === "#ja") applyLang("ja", false);
       });
 
       applyLang(detectInitialLang(), false);
