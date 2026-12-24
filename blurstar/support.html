@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BlurStar 지원 | Support</title>
+  <title>BlurStar Support</title>
   <style>
     :root {
       --bg: #0b0b0f;
@@ -24,6 +24,9 @@
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
       line-height: 1.68;
       -webkit-font-smoothing: antialiased;
+    }
+    :lang(ja) {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
     }
     .container {
       max-width: 780px;
@@ -147,18 +150,58 @@
   <main class="container">
     <header>
       <span class="badge">BlurStar Support</span>
-      <h1 id="page-title">앱 지원 및 고객센터</h1>
-      <p class="meta" id="page-meta">사진·영상 자동 얼굴 모자이크 &amp; 편집 툴킷 · 개발자: Eunseong Cho</p>
+      <h1 id="page-title">App Support</h1>
+      <p class="meta" id="page-meta">On-Device Face Mosaic &amp; Video Editing Toolkit · Developer: Eunseong Cho</p>
       <nav class="nav" aria-label="Page navigation" id="page-nav">
-        <a href="#ko" id="nav-ko" class="active" aria-current="true">한국어 안내</a>
-        <a href="#en" id="nav-en">English Support</a>
-        <a href="./privacy.html#ko" id="nav-privacy">개인정보 처리방침</a>
+        <a href="#en" id="nav-en" class="active" aria-current="true">English</a>
+        <a href="#ko" id="nav-ko">한국어</a>
+        <a href="#ja" id="nav-ja">日本語</a>
+        <a href="./privacy.html#en" id="nav-privacy">Privacy Policy</a>
       </nav>
     </header>
 
     <div id="content-wrapper">
+      <!-- ENGLISH VERSION (DEFAULT) -->
+      <div id="lang-en" class="lang-panel active" lang="en">
+        <section>
+          <h2>Key Features</h2>
+          <ul>
+            <li><strong>Photo Mosaic:</strong> Automatically detect faces in photos and selectively blur or pixelate only the people you choose.</li>
+            <li><strong>Video Mosaic:</strong> Track moving faces across video frames with fine-grained timeline adjustments.</li>
+            <li><strong>Photo &amp; Video Enhancement:</strong> Improve clarity and visual quality directly on your device.</li>
+            <li><strong>Video Editor:</strong> Trim and edit clips locally and export directly to your photo library.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Frequently Asked Questions</h2>
+
+          <h3>Q. Are my photos or videos uploaded to a server?</h3>
+          <p>No. All face detection, mosaic rendering, enhancement, and video editing run 100% locally on your device.</p>
+
+          <h3>Q. I cannot see some media items or save exported files.</h3>
+          <p>Open <strong>Settings &gt; Apps &gt; BlurStar &gt; Photos</strong> and check your photo library permission. If using Limited Access, add the desired items or allow full access.</p>
+
+          <h3>Q. Video export takes time or stops unexpectedly.</h3>
+          <p>High-resolution videos are processed frame by frame on your device. Please ensure sufficient free storage space and keep the app in the foreground during export.</p>
+
+          <h3>Q. Can I change ad tracking preferences later?</h3>
+          <p>Yes. You can update tracking permissions anytime under <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</p>
+        </section>
+
+        <section>
+          <h2>Contact Support</h2>
+          <p>
+            For bug reports, feedback, or support inquiries, please email us with your app version, OS version, and a brief description of the issue.
+          </p>
+          <a class="cta" href="mailto:superseong21004@gmail.com?subject=%5BBlurStar%20Support%5D%20">
+            Email Support (superseong21004@gmail.com)
+          </a>
+        </section>
+      </div>
+
       <!-- KOREAN VERSION -->
-      <div id="lang-ko" class="lang-panel active" lang="ko">
+      <div id="lang-ko" class="lang-panel" lang="ko">
         <section>
           <h2>주요 기능</h2>
           <ul>
@@ -199,48 +242,51 @@
         </section>
       </div>
 
-      <!-- ENGLISH VERSION -->
-      <div id="lang-en" class="lang-panel" lang="en">
+      <!-- JAPANESE VERSION -->
+      <div id="lang-ja" class="lang-panel" lang="ja">
         <section>
-          <h2>Key Features</h2>
+          <h2>主な機能</h2>
           <ul>
-            <li><strong>Photo Mosaic:</strong> Automatically detect faces in photos and selectively blur or pixelate only the people you choose.</li>
-            <li><strong>Video Mosaic:</strong> Track moving faces across video frames with fine-grained timeline adjustments.</li>
-            <li><strong>Photo &amp; Video Enhancement:</strong> Improve clarity and visual quality directly on your device.</li>
-            <li><strong>Video Editor:</strong> Trim and edit clips locally and export directly to your photo library.</li>
+            <li><strong>写真モザイク：</strong>写真内の顔をAIが自動検出し、隠したい人物だけを選んでモザイク・ぼかし・絵文字などを適用できます。</li>
+            <li><strong>動画モザイク：</strong>動く顔をフレームごとに自動追跡し、タイムラインで区間やスタイルを細かく調整できます。</li>
+            <li><strong>写真・動画補正：</strong>写真や動画の鮮明さ・解像感を端末内で手軽にアップスケール補正します。</li>
+            <li><strong>動画編集：</strong>不要な区間のカット・結合・速度調整を行い、オリジナル画質を保って写真ライブラリへ保存できます。</li>
           </ul>
         </section>
 
         <section>
-          <h2>Frequently Asked Questions</h2>
+          <h2>よくある質問（FAQ）</h2>
 
-          <h3>Q. Are my photos or videos uploaded to a server?</h3>
-          <p>No. All face detection, mosaic rendering, enhancement, and video editing run 100% locally on your device.</p>
+          <h3>Q. 写真や動画が外部サーバーへアップロードされますか？</h3>
+          <p>いいえ。BlurStarの顔検出、モザイク加工、画質補正、動画編集はすべて100%端末内で処理され、外部サーバーへ送信されることはありません。</p>
 
-          <h3>Q. I cannot see some media items or save exported files.</h3>
-          <p>Open <strong>Settings &gt; Apps &gt; BlurStar &gt; Photos</strong> and check your photo library permission. If using Limited Access, add the desired items or allow full access.</p>
+          <h3>Q. 写真や動画が一覧に表示されない、または保存できません。</h3>
+          <p><strong>設定 &gt; アプリ &gt; BlurStar &gt; 写真</strong> から写真ライブラリへのアクセスが許可されているかご確認ください。「選択した写真のみ」をご利用の場合は、同画面から対象項目を追加するか「フルアクセス」へ変更してください。</p>
 
-          <h3>Q. Video export takes time or stops unexpectedly.</h3>
-          <p>High-resolution videos are processed frame by frame on your device. Please ensure sufficient free storage space and keep the app in the foreground during export.</p>
+          <h3>Q. 動画モザイクの書き出しに時間がかかる、または途中で止まります。</h3>
+          <p>高解像度・長時間の動画は端末内でフレームごとにレンダリングを行うため、空き容量とメモリが必要です。端末のストレージ空き容量を確保し、書き出し中はアプリを画面に表示したままお待ちください。</p>
 
-          <h3>Q. Can I change ad tracking preferences later?</h3>
-          <p>Yes. You can update tracking permissions anytime under <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</p>
+          <h3>Q. 広告トラッキングの設定は後から変更できますか？</h3>
+          <p>はい。<strong>設定 &gt; プライバシーとセキュリティ &gt; トラッキング</strong> から、BlurStarのトラッキング許可をいつでも変更できます。</p>
         </section>
 
         <section>
-          <h2>Contact Support</h2>
+          <h2>メールでのお問い合わせ</h2>
           <p>
-            For bug reports, feedback, or support inquiries, please email us with your app version, OS version, and a brief description of the issue.
+            不具合の報告、機能改善のご要望、その他のお問い合わせは下記メールアドレスまでお送りください。内容を確認のうえ順次ご返信いたします。
           </p>
-          <a class="cta" href="mailto:superseong21004@gmail.com?subject=%5BBlurStar%20Support%5D%20">
-            Email Support (superseong21004@gmail.com)
+          <p>
+            <strong>スムーズな確認のためご記載いただきたい情報：</strong>アプリバージョン、OSバージョン、発生画面および再現手順
+          </p>
+          <a class="cta" href="mailto:superseong21004@gmail.com?subject=%5BBlurStar%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%5D%20">
+            メールで問い合わせる (superseong21004@gmail.com)
           </a>
         </section>
       </div>
     </div>
 
     <footer>
-      &copy; 2026 Eunseong Cho · BlurStar · <a href="./privacy.html#ko" id="footer-privacy">개인정보 처리방침</a>
+      &copy; 2026 Eunseong Cho · BlurStar · <a href="./privacy.html#en" id="footer-privacy">Privacy Policy</a>
     </footer>
   </main>
 
@@ -248,12 +294,38 @@
     (function () {
       var pageTitle = document.getElementById("page-title");
       var pageMeta = document.getElementById("page-meta");
-      var navKo = document.getElementById("nav-ko");
       var navEn = document.getElementById("nav-en");
+      var navKo = document.getElementById("nav-ko");
+      var navJa = document.getElementById("nav-ja");
       var navPrivacy = document.getElementById("nav-privacy");
       var footerPrivacy = document.getElementById("footer-privacy");
-      var koBlock = document.getElementById("lang-ko");
       var enBlock = document.getElementById("lang-en");
+      var koBlock = document.getElementById("lang-ko");
+      var jaBlock = document.getElementById("lang-ja");
+
+      var CONFIG = {
+        en: {
+          docTitle: "BlurStar Support",
+          heading: "App Support",
+          meta: "On-Device Face Mosaic & Video Editing Toolkit · Developer: Eunseong Cho",
+          privacyLabel: "Privacy Policy",
+          privacyHref: "./privacy.html#en"
+        },
+        ko: {
+          docTitle: "BlurStar 지원",
+          heading: "앱 지원 및 고객센터",
+          meta: "사진·영상 자동 얼굴 모자이크 & 편집 툴킷 · 개발자: Eunseong Cho",
+          privacyLabel: "개인정보 처리방침",
+          privacyHref: "./privacy.html#ko"
+        },
+        ja: {
+          docTitle: "BlurStar サポート",
+          heading: "アプリサポート・お問い合わせ",
+          meta: "写真・動画のAI顔モザイク＆編集ツールキット · 開発者: Eunseong Cho",
+          privacyLabel: "プライバシーポリシー",
+          privacyHref: "./privacy.html#ja"
+        }
+      };
 
       function detectInitialLang() {
         var params = new URLSearchParams(window.location.search);
@@ -261,55 +333,53 @@
         var hash = window.location.hash.toLowerCase();
         var browserLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
 
-        if (langParam === "en" || hash === "#en") return "en";
+        if (langParam === "ja" || hash === "#ja") return "ja";
         if (langParam === "ko" || hash === "#ko") return "ko";
-        return browserLang.startsWith("ko") ? "ko" : "en";
+        if (langParam === "en" || hash === "#en") return "en";
+
+        if (browserLang.startsWith("ja")) return "ja";
+        if (browserLang.startsWith("ko")) return "ko";
+        return "en";
       }
 
       function applyLang(lang, updateHash) {
-        var isEn = lang === "en";
+        var activeLang = CONFIG[lang] ? lang : "en";
+        var cfg = CONFIG[activeLang];
 
-        document.documentElement.lang = isEn ? "en" : "ko";
-        document.title = isEn ? "BlurStar Support" : "BlurStar 지원";
-        pageTitle.textContent = isEn ? "App Support" : "앱 지원 및 고객센터";
-        pageMeta.textContent = isEn
-          ? "On-Device Face Mosaic & Video Editing Toolkit · Developer: Eunseong Cho"
-          : "사진·영상 자동 얼굴 모자이크 & 편집 툴킷 · 개발자: Eunseong Cho";
+        document.documentElement.lang = activeLang;
+        document.title = cfg.docTitle;
+        pageTitle.textContent = cfg.heading;
+        pageMeta.textContent = cfg.meta;
 
-        var privacyHref = isEn ? "./privacy.html#en" : "./privacy.html#ko";
-        var privacyLabel = isEn ? "Privacy Policy" : "개인정보 처리방침";
-        navPrivacy.textContent = privacyLabel;
-        navPrivacy.setAttribute("href", privacyHref);
-        footerPrivacy.textContent = privacyLabel;
-        footerPrivacy.setAttribute("href", privacyHref);
+        navPrivacy.textContent = cfg.privacyLabel;
+        navPrivacy.setAttribute("href", cfg.privacyHref);
+        footerPrivacy.textContent = cfg.privacyLabel;
+        footerPrivacy.setAttribute("href", cfg.privacyHref);
 
-        navKo.classList.toggle("active", !isEn);
-        navEn.classList.toggle("active", isEn);
-        navKo.setAttribute("aria-current", !isEn ? "true" : "false");
-        navEn.setAttribute("aria-current", isEn ? "true" : "false");
+        var navMap = { en: navEn, ko: navKo, ja: navJa };
+        var blockMap = { en: enBlock, ko: koBlock, ja: jaBlock };
 
-        koBlock.classList.toggle("active", !isEn);
-        enBlock.classList.toggle("active", isEn);
+        ["en", "ko", "ja"].forEach(function (code) {
+          var isCurrent = code === activeLang;
+          navMap[code].classList.toggle("active", isCurrent);
+          navMap[code].setAttribute("aria-current", isCurrent ? "true" : "false");
+          blockMap[code].classList.toggle("active", isCurrent);
+        });
 
         if (updateHash && window.history && window.history.replaceState) {
-          window.history.replaceState(null, "", isEn ? "#en" : "#ko");
+          window.history.replaceState(null, "", "#" + activeLang);
         }
       }
 
-      navKo.addEventListener("click", function (e) {
-        e.preventDefault();
-        applyLang("ko", true);
-      });
-
-      navEn.addEventListener("click", function (e) {
-        e.preventDefault();
-        applyLang("en", true);
-      });
+      navEn.addEventListener("click", function (e) { e.preventDefault(); applyLang("en", true); });
+      navKo.addEventListener("click", function (e) { e.preventDefault(); applyLang("ko", true); });
+      navJa.addEventListener("click", function (e) { e.preventDefault(); applyLang("ja", true); });
 
       window.addEventListener("hashchange", function () {
         var hash = window.location.hash.toLowerCase();
         if (hash === "#en") applyLang("en", false);
         else if (hash === "#ko") applyLang("ko", false);
+        else if (hash === "#ja") applyLang("ja", false);
       });
 
       applyLang(detectInitialLang(), false);
