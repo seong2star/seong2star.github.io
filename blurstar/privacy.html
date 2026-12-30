@@ -28,6 +28,9 @@
     :lang(ja) {
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
     }
+    :lang(zh-Hant) {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
     .container {
       max-width: 780px;
       margin: 0 auto;
@@ -149,6 +152,7 @@
         <a href="#en" id="nav-en" class="active" aria-current="true">English</a>
         <a href="#ko" id="nav-ko">한국어</a>
         <a href="#ja" id="nav-ja">日本語</a>
+        <a href="#zh-hant" id="nav-zh-hant">繁體中文</a>
         <a href="./support.html#en" id="nav-support">App Support</a>
       </nav>
     </header>
@@ -381,6 +385,83 @@
           </ul>
         </section>
       </div>
+
+      <!-- TRADITIONAL CHINESE VERSION (TAIWAN / HONG KONG) -->
+      <div id="lang-zh-hant" class="lang-panel" lang="zh-Hant">
+        <section>
+          <h2>1. 核心原則：100% 裝置端本機處理</h2>
+          <div class="highlight">
+            BlurStar 無須註冊會員或登入，絕不會將您選取的照片、影片原始檔案或編輯成果上傳、收集或儲存至任何外部伺服器。
+          </div>
+          <p>
+            AI 臉部自動偵測、照片與影片馬賽克及模糊處理、畫質強化、影片編輯等所有媒體處理作業，皆完全於您的裝置端（On-Device）直接完成。
+          </p>
+        </section>
+
+        <section>
+          <h2>2. 裝置權限與使用目的</h2>
+          <ul>
+            <li><strong>照片圖庫存取權限（選用）：</strong>僅用於載入您欲編輯的照片與影片，以及將完成馬賽克、強化或編輯的成果儲存回您的照片圖庫。</li>
+            <li>本 App 同時支援完整照片圖庫取用與僅允許選取照片的<strong>限制取用</strong>，您可隨時於裝置設定中自由變更。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. 廣告服務與第三方 SDK（Google AdMob）</h2>
+          <p>
+            為維持 BlurStar 免費營運，本 App 僅於畫面中的廣告顯示區域使用 <strong>Google AdMob</strong> 廣告 SDK。廣告連線與您的本機照片及影片資料完全隔離。
+          </p>
+          <p>
+            為提供廣告、控制顯示頻率、衡量成效及進行穩定性診斷，Google AdMob 可能會處理以下類別的資料：
+          </p>
+          <ul>
+            <li>裝置識別碼與廣告識別碼（IDFA，僅於您透過「App 追蹤透明度 (ATT)」同意時）</li>
+            <li>依據 IP 位址推估的大約位置資訊</li>
+            <li>產品互動與廣告資料（例如廣告曝光與點選次數）</li>
+            <li>當機記錄與效能等診斷資料</li>
+          </ul>
+          <p>
+            如需更多資訊，請參閱 Google 官方政策：<br />
+            <a href="https://policies.google.com/privacy?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 隱私權政策</a> ·
+            <a href="https://policies.google.com/technologies/ads?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 廣告政策</a>
+          </p>
+          <p>
+            您可在首次啟動時的權限提示中拒絕追蹤，或隨時前往 <strong>設定 &gt; 隱私權與安全性 &gt; 追蹤</strong> 變更廣告追蹤權限。即使拒絕追蹤，仍可照常使用所有編輯功能，並可能顯示非個人化廣告。
+          </p>
+        </section>
+
+        <section>
+          <h2>4. 資料保留與刪除</h2>
+          <p>
+            由於開發者並未營運會員帳號系統或媒體儲存伺服器，因此不會保留您的任何個人資料或照片、影片檔案。編輯過程中在裝置端產生的暫存檔案會在作業結束後自動清理，或於刪除 App 時自裝置中完全移除。
+          </p>
+        </section>
+
+        <section>
+          <h2>5. 兒童隱私保護</h2>
+          <p>
+            BlurStar 不會刻意收集未達所在地區法定年齡兒童的個人資訊。若您認為有任何相關疑慮，請立即透過下方電子郵件與我們聯絡。
+          </p>
+        </section>
+
+        <section>
+          <h2>6. 隱私權政策變更</h2>
+          <p>
+            本隱私權政策可能會依相關法規或服務異動不定期更新。如有任何修改，將於本頁面公佈並更新生效日期。
+          </p>
+        </section>
+
+        <section>
+          <h2>7. 聯絡方式</h2>
+          <p>
+            如對本隱私權政策有任何疑問或建議，請透過下方電子郵件聯絡我們。
+          </p>
+          <ul>
+            <li><strong>開發者：</strong>Eunseong Cho</li>
+            <li><strong>電子郵件：</strong><a href="mailto:superseong21004@gmail.com">superseong21004@gmail.com</a></li>
+          </ul>
+        </section>
+      </div>
     </div>
 
     <footer>
@@ -395,13 +476,16 @@
       var navEn = document.getElementById("nav-en");
       var navKo = document.getElementById("nav-ko");
       var navJa = document.getElementById("nav-ja");
+      var navZhHant = document.getElementById("nav-zh-hant");
       var navSupport = document.getElementById("nav-support");
       var enBlock = document.getElementById("lang-en");
       var koBlock = document.getElementById("lang-ko");
       var jaBlock = document.getElementById("lang-ja");
+      var zhHantBlock = document.getElementById("lang-zh-hant");
 
       var CONFIG = {
         en: {
+          htmlLang: "en",
           docTitle: "BlurStar Privacy Policy",
           heading: "Privacy Policy",
           meta: "Effective Date: 2026-12-15 · Developer: Eunseong Cho",
@@ -409,6 +493,7 @@
           supportHref: "./support.html#en"
         },
         ko: {
+          htmlLang: "ko",
           docTitle: "BlurStar 개인정보 처리방침",
           heading: "개인정보 처리방침",
           meta: "시행일: 2026-12-15 · 개발자: Eunseong Cho",
@@ -416,24 +501,44 @@
           supportHref: "./support.html#ko"
         },
         ja: {
+          htmlLang: "ja",
           docTitle: "BlurStar プライバシーポリシー",
           heading: "プライバシーポリシー",
           meta: "施行日: 2026-12-15 · 開発者: Eunseong Cho",
           supportLabel: "サポート・お問い合わせ",
           supportHref: "./support.html#ja"
+        },
+        "zh-hant": {
+          htmlLang: "zh-Hant",
+          docTitle: "BlurStar 隱私權政策",
+          heading: "隱私權政策",
+          meta: "生效日期：2026-12-15 · 開發者：Eunseong Cho",
+          supportLabel: "App 支援 · 聯絡我們",
+          supportHref: "./support.html#zh-hant"
         }
       };
 
+      function normalizeLang(value) {
+        var v = (value || "").toLowerCase().replace(/^#/, "");
+        if (v === "zh-hant" || v === "zh-tw" || v === "zh-hk" || v === "zh-mo") return "zh-hant";
+        if (v === "ja" || v.startsWith("ja-")) return "ja";
+        if (v === "ko" || v.startsWith("ko-")) return "ko";
+        if (v === "en" || v.startsWith("en-")) return "en";
+        return "";
+      }
+
       function detectInitialLang() {
         var params = new URLSearchParams(window.location.search);
-        var langParam = (params.get("lang") || "").toLowerCase();
-        var hash = window.location.hash.toLowerCase();
+        var fromParam = normalizeLang(params.get("lang"));
+        if (fromParam) return fromParam;
+
+        var fromHash = normalizeLang(window.location.hash);
+        if (fromHash) return fromHash;
+
         var browserLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
-
-        if (langParam === "ja" || hash === "#ja") return "ja";
-        if (langParam === "ko" || hash === "#ko") return "ko";
-        if (langParam === "en" || hash === "#en") return "en";
-
+        if (browserLang.startsWith("zh-hant") || browserLang.startsWith("zh-tw") || browserLang.startsWith("zh-hk") || browserLang.startsWith("zh-mo")) {
+          return "zh-hant";
+        }
         if (browserLang.startsWith("ja")) return "ja";
         if (browserLang.startsWith("ko")) return "ko";
         return "en";
@@ -443,7 +548,7 @@
         var activeLang = CONFIG[lang] ? lang : "en";
         var cfg = CONFIG[activeLang];
 
-        document.documentElement.lang = activeLang;
+        document.documentElement.lang = cfg.htmlLang;
         document.title = cfg.docTitle;
         pageTitle.textContent = cfg.heading;
         pageMeta.textContent = cfg.meta;
@@ -451,10 +556,10 @@
         navSupport.textContent = cfg.supportLabel;
         navSupport.setAttribute("href", cfg.supportHref);
 
-        var navMap = { en: navEn, ko: navKo, ja: navJa };
-        var blockMap = { en: enBlock, ko: koBlock, ja: jaBlock };
+        var navMap = { en: navEn, ko: navKo, ja: navJa, "zh-hant": navZhHant };
+        var blockMap = { en: enBlock, ko: koBlock, ja: jaBlock, "zh-hant": zhHantBlock };
 
-        ["en", "ko", "ja"].forEach(function (code) {
+        ["en", "ko", "ja", "zh-hant"].forEach(function (code) {
           var isCurrent = code === activeLang;
           navMap[code].classList.toggle("active", isCurrent);
           navMap[code].setAttribute("aria-current", isCurrent ? "true" : "false");
@@ -469,12 +574,11 @@
       navEn.addEventListener("click", function (e) { e.preventDefault(); applyLang("en", true); });
       navKo.addEventListener("click", function (e) { e.preventDefault(); applyLang("ko", true); });
       navJa.addEventListener("click", function (e) { e.preventDefault(); applyLang("ja", true); });
+      navZhHant.addEventListener("click", function (e) { e.preventDefault(); applyLang("zh-hant", true); });
 
       window.addEventListener("hashchange", function () {
-        var hash = window.location.hash.toLowerCase();
-        if (hash === "#en") applyLang("en", false);
-        else if (hash === "#ko") applyLang("ko", false);
-        else if (hash === "#ja") applyLang("ja", false);
+        var nextLang = normalizeLang(window.location.hash);
+        if (nextLang) applyLang(nextLang, false);
       });
 
       applyLang(detectInitialLang(), false);
