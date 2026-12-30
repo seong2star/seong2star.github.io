@@ -28,6 +28,9 @@
     :lang(ja) {
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
     }
+    :lang(zh-Hant) {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
     .container {
       max-width: 780px;
       margin: 0 auto;
@@ -151,11 +154,12 @@
     <header>
       <span class="badge">BlurStar Support</span>
       <h1 id="page-title">App Support</h1>
-      <p class="meta" id="page-meta">On-Device Face Mosaic &amp; Video Editing Toolkit · Developer: Eunseong Cho</p>
+      <p class="meta" id="page-meta">On-Device Face Mosaic, Background Blur &amp; Video Toolkit · Developer: Eunseong Cho</p>
       <nav class="nav" aria-label="Page navigation" id="page-nav">
         <a href="#en" id="nav-en" class="active" aria-current="true">English</a>
         <a href="#ko" id="nav-ko">한국어</a>
         <a href="#ja" id="nav-ja">日本語</a>
+        <a href="#zh-hant" id="nav-zh-hant">繁體中文</a>
         <a href="./privacy.html#en" id="nav-privacy">Privacy Policy</a>
       </nav>
     </header>
@@ -166,10 +170,11 @@
         <section>
           <h2>Key Features</h2>
           <ul>
-            <li><strong>Photo Mosaic:</strong> Automatically detect faces in photos and selectively blur or pixelate only the people you choose.</li>
-            <li><strong>Video Mosaic:</strong> Track moving faces across video frames with fine-grained timeline adjustments.</li>
+            <li><strong>Photo Mosaic &amp; Background Blur:</strong> Automatically detect faces in photos to blur or pixelate selected people, or separate subjects with AI to blur only the background.</li>
+            <li><strong>Video Mosaic &amp; Background Blur:</strong> Auto-track moving faces, manually track objects like license plates, and apply real-time AI person background blur.</li>
+            <li><strong>EXIF Metadata Removal:</strong> Optionally strip GPS location, device info, and capture timestamp when saving photos and videos while preserving orientation and color.</li>
             <li><strong>Photo &amp; Video Enhancement:</strong> Improve clarity and visual quality directly on your device.</li>
-            <li><strong>Video Editor:</strong> Trim and edit clips locally and export directly to your photo library.</li>
+            <li><strong>Video Editor:</strong> Trim, merge, adjust speed, and export clips locally to your photo library.</li>
           </ul>
         </section>
 
@@ -177,13 +182,16 @@
           <h2>Frequently Asked Questions</h2>
 
           <h3>Q. Are my photos or videos uploaded to a server?</h3>
-          <p>No. All face detection, mosaic rendering, enhancement, and video editing run 100% locally on your device.</p>
+          <p>No. All face detection, mosaic rendering, AI background blur, enhancement, and video editing run 100% locally on your device.</p>
+
+          <h3>Q. How do I remove location (GPS) or EXIF metadata on save?</h3>
+          <p>Open <strong>Settings</strong> (gear icon at the top right of the Home screen) and enable <strong>Remove Metadata (EXIF) on Save</strong>. GPS location, camera model, and capture time will be stripped automatically while keeping orientation and colors intact.</p>
 
           <h3>Q. I cannot see some media items or save exported files.</h3>
           <p>Open <strong>Settings &gt; Apps &gt; BlurStar &gt; Photos</strong> and check your photo library permission. If using Limited Access, add the desired items or allow full access.</p>
 
           <h3>Q. Video export takes time or stops unexpectedly.</h3>
-          <p>High-resolution videos are processed frame by frame on your device. Please ensure sufficient free storage space and keep the app in the foreground during export.</p>
+          <p>High-resolution videos are processed frame by frame on your device (especially when AI Background Blur is enabled). Please ensure sufficient free storage space and keep the app in the foreground during export.</p>
 
           <h3>Q. Can I change ad tracking preferences later?</h3>
           <p>Yes. You can update tracking permissions anytime under <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</p>
@@ -205,10 +213,11 @@
         <section>
           <h2>주요 기능</h2>
           <ul>
-            <li><strong>사진 모자이크:</strong> 사진 속 얼굴을 자동으로 인식하고 원하는 인물만 선택해 모자이크·블러를 적용합니다.</li>
-            <li><strong>영상 모자이크:</strong> 프레임별 얼굴 추적 및 구간 미세 조정으로 움직이는 영상 속 얼굴을 가릴 수 있습니다.</li>
+            <li><strong>사진 모자이크 &amp; 배경 블러:</strong> 사진 속 얼굴을 자동으로 인식해 원하는 인물만 가리고, AI 피사체 분리로 배경만 자연스럽게 흐리게 처리합니다.</li>
+            <li><strong>영상 모자이크 &amp; 배경 블러:</strong> 움직이는 얼굴 자동 추적, 번호판·사물 지정 추적은 물론 AI 인물 분리 기반 실시간 배경 블러를 지원합니다.</li>
+            <li><strong>메타데이터(EXIF) 삭제:</strong> 설정에서 켜두면 사진·영상 저장 시 위치(GPS), 촬영 기기, 촬영 시각 정보를 제거하고 회전과 색상은 유지합니다.</li>
             <li><strong>화질 보정:</strong> 사진과 영상의 선명도·해상도를 기기 내부에서 빠르게 보정합니다.</li>
-            <li><strong>영상 편집:</strong> 불필요한 구간 자르기·편집 후 원본 화질을 유지해 앨범에 저장합니다.</li>
+            <li><strong>영상 편집:</strong> 컷 편집·합치기·배속 조절 후 원본 화질을 유지해 앨범에 저장합니다.</li>
           </ul>
         </section>
 
@@ -216,13 +225,16 @@
           <h2>자주 묻는 질문 (FAQ)</h2>
 
           <h3>Q. 내 사진이나 영상이 외부 서버로 업로드되나요?</h3>
-          <p>아니요. BlurStar의 모든 얼굴 인식, 모자이크, 화질 보정, 영상 편집은 100% 기기 내부에서만 처리되며 외부 서버로 전송되지 않습니다.</p>
+          <p>아니요. BlurStar의 모든 얼굴 인식, 모자이크, AI 배경 블러, 화질 보정, 영상 편집은 100% 기기 내부에서만 처리되며 외부 서버로 전송되지 않습니다.</p>
+
+          <h3>Q. 저장할 때 위치(GPS)나 EXIF 정보를 지울 수 있나요?</h3>
+          <p>홈 화면 우측 상단 <strong>설정(톱니바퀴)</strong>에서 <strong>저장 시 메타데이터(EXIF) 삭제</strong>를 켜면 됩니다. 이후 저장되는 사진·영상에서 위치(GPS), 촬영 기기, 촬영 시각 정보가 자동으로 제거됩니다.</p>
 
           <h3>Q. 사진이나 영상이 목록에 보이지 않거나 저장이 안 됩니다.</h3>
           <p><strong>기기 설정 &gt; 앱 &gt; BlurStar &gt; 사진</strong>에서 접근 권한이 허용되어 있는지 확인해 주세요. '제한된 접근'을 사용 중인 경우, 해당 메뉴에서 편집할 항목을 추가로 선택할 수 있습니다.</p>
 
           <h3>Q. 영상 모자이크 내보내기 시간이 길거나 중단됩니다.</h3>
-          <p>고해상도·장시간 영상은 기기 내부에서 프레임 단위로 직접 렌더링하므로 저장 공간과 메모리가 필요합니다. 기기의 여유 저장 공간을 확보하고, 내보내기 중에는 앱을 화면에 유지해 주세요.</p>
+          <p>고해상도·장시간 영상은 기기 내부에서 프레임 단위로 직접 렌더링하므로(특히 배경 블러 사용 시) 저장 공간과 메모리가 필요합니다. 기기의 여유 저장 공간을 확보하고, 내보내기 중에는 앱을 화면에 유지해 주세요.</p>
 
           <h3>Q. 광고 추적 설정을 나중에 바꿀 수 있나요?</h3>
           <p>네. <strong>기기 설정 &gt; 개인정보 보호 및 보안 &gt; 추적</strong>에서 BlurStar의 추적 허용 여부를 언제든지 변경할 수 있습니다.</p>
@@ -247,8 +259,9 @@
         <section>
           <h2>主な機能</h2>
           <ul>
-            <li><strong>写真モザイク：</strong>写真内の顔をAIが自動検出し、隠したい人物だけを選んでモザイク・ぼかし・絵文字などを適用できます。</li>
-            <li><strong>動画モザイク：</strong>動く顔をフレームごとに自動追跡し、タイムラインで区間やスタイルを細かく調整できます。</li>
+            <li><strong>写真モザイク＆背景ぼかし：</strong>写真内の顔をAIが自動検出してモザイク・ぼかし・絵文字などを適用でき、AI被写体分離で背景だけを自然にぼかせます。</li>
+            <li><strong>動画モザイク＆背景ぼかし：</strong>動く顔の自動追跡、ナンバープレートや物体の指定追跡に加え、AI人物分離によるリアルタイム背景ぼかしに対応しています。</li>
+            <li><strong>メタデータ(EXIF)削除：</strong>設定をオンにしておくと、写真・動画の保存時に位置情報(GPS)・撮影機種・撮影日時を削除し、向きと色味はそのまま保持します。</li>
             <li><strong>写真・動画補正：</strong>写真や動画の鮮明さ・解像感を端末内で手軽にアップスケール補正します。</li>
             <li><strong>動画編集：</strong>不要な区間のカット・結合・速度調整を行い、オリジナル画質を保って写真ライブラリへ保存できます。</li>
           </ul>
@@ -258,13 +271,16 @@
           <h2>よくある質問（FAQ）</h2>
 
           <h3>Q. 写真や動画が外部サーバーへアップロードされますか？</h3>
-          <p>いいえ。BlurStarの顔検出、モザイク加工、画質補正、動画編集はすべて100%端末内で処理され、外部サーバーへ送信されることはありません。</p>
+          <p>いいえ。BlurStarの顔検出、モザイク加工、AI背景ぼかし、画質補正、動画編集はすべて100%端末内で処理され、外部サーバーへ送信されることはありません。</p>
+
+          <h3>Q. 保存時に位置情報(GPS)やEXIFメタデータを削除できますか？</h3>
+          <p>ホーム画面右上の<strong>設定（歯車アイコン）</strong>から<strong>保存時にメタデータ(EXIF)を削除</strong>をオンにしてください。以降、写真や動画を保存する際にGPS・撮影機種・撮影日時が自動で削除されます。</p>
 
           <h3>Q. 写真や動画が一覧に表示されない、または保存できません。</h3>
           <p><strong>設定 &gt; アプリ &gt; BlurStar &gt; 写真</strong> から写真ライブラリへのアクセスが許可されているかご確認ください。「選択した写真のみ」をご利用の場合は、同画面から対象項目を追加するか「フルアクセス」へ変更してください。</p>
 
           <h3>Q. 動画モザイクの書き出しに時間がかかる、または途中で止まります。</h3>
-          <p>高解像度・長時間の動画は端末内でフレームごとにレンダリングを行うため、空き容量とメモリが必要です。端末のストレージ空き容量を確保し、書き出し中はアプリを画面に表示したままお待ちください。</p>
+          <p>高解像度・長時間の動画は端末内でフレームごとにレンダリングを行うため（特に背景ぼかし使用時）、空き容量とメモリが必要です。端末のストレージ空き容量を確保し、書き出し中はアプリを画面に表示したままお待ちください。</p>
 
           <h3>Q. 広告トラッキングの設定は後から変更できますか？</h3>
           <p>はい。<strong>設定 &gt; プライバシーとセキュリティ &gt; トラッキング</strong> から、BlurStarのトラッキング許可をいつでも変更できます。</p>
@@ -283,6 +299,52 @@
           </a>
         </section>
       </div>
+
+      <!-- TRADITIONAL CHINESE VERSION (TAIWAN / HONG KONG) -->
+      <div id="lang-zh-hant" class="lang-panel" lang="zh-Hant">
+        <section>
+          <h2>主要功能</h2>
+          <ul>
+            <li><strong>照片馬賽克與背景模糊：</strong>AI 自動偵測照片中的臉部並選擇性套用馬賽克、模糊或表情符號，也可透過 AI 主體分離僅將背景自然模糊。</li>
+            <li><strong>影片馬賽克與背景模糊：</strong>支援動態臉部自動追蹤、車牌與物件指定追蹤，以及基於 AI 人物分離的即時背景模糊效果。</li>
+            <li><strong>移除中繼資料 (EXIF)：</strong>開啟設定後，儲存照片與影片時會自動移除位置 (GPS)、拍攝裝置與拍攝時間資訊，同時保留方向與色彩。</li>
+            <li><strong>照片與影片畫質強化：</strong>完全在裝置端快速提升照片與影片的銳利度及清晰度。</li>
+            <li><strong>影片編輯：</strong>提供精準剪輯、片段合併與倍速調整，以原始畫質直接儲存至照片圖庫。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>常見問題 (FAQ)</h2>
+
+          <h3>Q. 我的照片或影片會上傳至外部伺服器嗎？</h3>
+          <p>不會。BlurStar 的所有臉部偵測、馬賽克、AI 背景模糊、畫質強化與影片編輯皆 100% 於裝置端本機處理，絕不傳送至任何外部伺服器。</p>
+
+          <h3>Q. 儲存時可以移除位置 (GPS) 或 EXIF 中繼資料嗎？</h3>
+          <p>可以。請點一下首頁右上角的<strong>設定（齒輪圖示）</strong>，開啟<strong>儲存時移除中繼資料 (EXIF)</strong>。開啟後，儲存照片與影片時將自動移除位置 (GPS)、拍攝裝置與拍攝時間資訊。</p>
+
+          <h3>Q. 清單中看不到部分照片或影片，或無法儲存檔案。</h3>
+          <p>請前往<strong>設定 &gt; App &gt; BlurStar &gt; 照片</strong>確認照片圖庫權限設定。若使用「限制取用」，可在該選單中新增要編輯的項目，或切換為「完整取用」。</p>
+
+          <h3>Q. 影片輸出時間較長或中途停止。</h3>
+          <p>高解析度或較長的影片會在裝置端逐格運算（特別是啟用背景模糊時），需要足夠的儲存空間與記憶體。請確認裝置保有充足的可用空間，並在輸出期間讓 App 保持在螢幕前景顯示。</p>
+
+          <h3>Q. 之後可以變更廣告追蹤設定嗎？</h3>
+          <p>可以。您隨時可前往<strong>設定 &gt; 隱私權與安全性 &gt; 追蹤</strong>變更 BlurStar 的追蹤權限。</p>
+        </section>
+
+        <section>
+          <h2>聯絡我們</h2>
+          <p>
+            如有錯誤回報、功能建議或其他使用疑問，歡迎寄信至下方電子郵件，我們將依序確認並回覆。
+          </p>
+          <p>
+            <strong>建議一併提供的資訊以利快速排查：</strong>App 版本、系統版本、問題發生畫面與重現步驟
+          </p>
+          <a class="cta" href="mailto:superseong21004@gmail.com?subject=%5BBlurStar%20%E6%94%AF%E6%8F%B4%5D%20">
+            傳送支援郵件 (superseong21004@gmail.com)
+          </a>
+        </section>
+      </div>
     </div>
 
     <footer>
@@ -297,46 +359,70 @@
       var navEn = document.getElementById("nav-en");
       var navKo = document.getElementById("nav-ko");
       var navJa = document.getElementById("nav-ja");
+      var navZhHant = document.getElementById("nav-zh-hant");
       var navPrivacy = document.getElementById("nav-privacy");
       var footerPrivacy = document.getElementById("footer-privacy");
       var enBlock = document.getElementById("lang-en");
       var koBlock = document.getElementById("lang-ko");
       var jaBlock = document.getElementById("lang-ja");
+      var zhHantBlock = document.getElementById("lang-zh-hant");
 
       var CONFIG = {
         en: {
+          htmlLang: "en",
           docTitle: "BlurStar Support",
           heading: "App Support",
-          meta: "On-Device Face Mosaic & Video Editing Toolkit · Developer: Eunseong Cho",
+          meta: "On-Device Face Mosaic, Background Blur & Video Toolkit · Developer: Eunseong Cho",
           privacyLabel: "Privacy Policy",
           privacyHref: "./privacy.html#en"
         },
         ko: {
+          htmlLang: "ko",
           docTitle: "BlurStar 지원",
           heading: "앱 지원 및 고객센터",
-          meta: "사진·영상 자동 얼굴 모자이크 & 편집 툴킷 · 개발자: Eunseong Cho",
+          meta: "사진·영상 자동 얼굴 모자이크 · 배경 블러 & 편집 툴킷 · 개발자: Eunseong Cho",
           privacyLabel: "개인정보 처리방침",
           privacyHref: "./privacy.html#ko"
         },
         ja: {
+          htmlLang: "ja",
           docTitle: "BlurStar サポート",
           heading: "アプリサポート・お問い合わせ",
-          meta: "写真・動画のAI顔モザイク＆編集ツールキット · 開発者: Eunseong Cho",
+          meta: "写真・動画のAI顔モザイク・背景ぼかし＆編集ツールキット · 開発者: Eunseong Cho",
           privacyLabel: "プライバシーポリシー",
           privacyHref: "./privacy.html#ja"
+        },
+        "zh-hant": {
+          htmlLang: "zh-Hant",
+          docTitle: "BlurStar 支援",
+          heading: "App 支援與聯絡我們",
+          meta: "裝置端 AI 臉部馬賽克、背景模糊與影片編輯工具箱 · 開發者：Eunseong Cho",
+          privacyLabel: "隱私權政策",
+          privacyHref: "./privacy.html#zh-hant"
         }
       };
 
+      function normalizeLang(value) {
+        var v = (value || "").toLowerCase().replace(/^#/, "");
+        if (v === "zh-hant" || v === "zh-tw" || v === "zh-hk" || v === "zh-mo") return "zh-hant";
+        if (v === "ja" || v.startsWith("ja-")) return "ja";
+        if (v === "ko" || v.startsWith("ko-")) return "ko";
+        if (v === "en" || v.startsWith("en-")) return "en";
+        return "";
+      }
+
       function detectInitialLang() {
         var params = new URLSearchParams(window.location.search);
-        var langParam = (params.get("lang") || "").toLowerCase();
-        var hash = window.location.hash.toLowerCase();
+        var fromParam = normalizeLang(params.get("lang"));
+        if (fromParam) return fromParam;
+
+        var fromHash = normalizeLang(window.location.hash);
+        if (fromHash) return fromHash;
+
         var browserLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
-
-        if (langParam === "ja" || hash === "#ja") return "ja";
-        if (langParam === "ko" || hash === "#ko") return "ko";
-        if (langParam === "en" || hash === "#en") return "en";
-
+        if (browserLang.startsWith("zh-hant") || browserLang.startsWith("zh-tw") || browserLang.startsWith("zh-hk") || browserLang.startsWith("zh-mo")) {
+          return "zh-hant";
+        }
         if (browserLang.startsWith("ja")) return "ja";
         if (browserLang.startsWith("ko")) return "ko";
         return "en";
@@ -346,7 +432,7 @@
         var activeLang = CONFIG[lang] ? lang : "en";
         var cfg = CONFIG[activeLang];
 
-        document.documentElement.lang = activeLang;
+        document.documentElement.lang = cfg.htmlLang;
         document.title = cfg.docTitle;
         pageTitle.textContent = cfg.heading;
         pageMeta.textContent = cfg.meta;
@@ -356,10 +442,10 @@
         footerPrivacy.textContent = cfg.privacyLabel;
         footerPrivacy.setAttribute("href", cfg.privacyHref);
 
-        var navMap = { en: navEn, ko: navKo, ja: navJa };
-        var blockMap = { en: enBlock, ko: koBlock, ja: jaBlock };
+        var navMap = { en: navEn, ko: navKo, ja: navJa, "zh-hant": navZhHant };
+        var blockMap = { en: enBlock, ko: koBlock, ja: jaBlock, "zh-hant": zhHantBlock };
 
-        ["en", "ko", "ja"].forEach(function (code) {
+        ["en", "ko", "ja", "zh-hant"].forEach(function (code) {
           var isCurrent = code === activeLang;
           navMap[code].classList.toggle("active", isCurrent);
           navMap[code].setAttribute("aria-current", isCurrent ? "true" : "false");
@@ -374,12 +460,11 @@
       navEn.addEventListener("click", function (e) { e.preventDefault(); applyLang("en", true); });
       navKo.addEventListener("click", function (e) { e.preventDefault(); applyLang("ko", true); });
       navJa.addEventListener("click", function (e) { e.preventDefault(); applyLang("ja", true); });
+      navZhHant.addEventListener("click", function (e) { e.preventDefault(); applyLang("zh-hant", true); });
 
       window.addEventListener("hashchange", function () {
-        var hash = window.location.hash.toLowerCase();
-        if (hash === "#en") applyLang("en", false);
-        else if (hash === "#ko") applyLang("ko", false);
-        else if (hash === "#ja") applyLang("ja", false);
+        var nextLang = normalizeLang(window.location.hash);
+        if (nextLang) applyLang(nextLang, false);
       });
 
       applyLang(detectInitialLang(), false);
